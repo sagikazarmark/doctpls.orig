@@ -1,0 +1,7 @@
+<root>
+  <section>
+    <row>{% for x in items %}</row>
+    <row>{{ x }}</row>
+    <row>{% endfor %}</row>
+  </section>
+</root>

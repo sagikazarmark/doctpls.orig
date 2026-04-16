@@ -1,0 +1,5 @@
+<root>
+  <_>{%- if show -%}</_>
+  <item>content</item>
+  <_>{%- endif -%}</_>
+</root>

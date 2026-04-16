@@ -1,0 +1,5 @@
+<root>
+  <empty/>
+  <with_default>fallback</with_default>
+  <surrounded>beforeafter</surrounded>
+</root>

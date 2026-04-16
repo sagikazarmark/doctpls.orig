@@ -1,0 +1,5 @@
+<root>
+  <!-- This is a comment -->
+  <item>{{ value }}</item>
+  <!-- Another comment with special chars: < > & -->
+</root>

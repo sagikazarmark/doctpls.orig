@@ -1,0 +1,14 @@
+{
+  "data": {
+    "level1": "L1",
+    "nested": {
+      "level2": "L2",
+      "deep": {
+        "level3": "L3",
+        "deeper": {
+          "level4": "L4"
+        }
+      }
+    }
+  }
+}

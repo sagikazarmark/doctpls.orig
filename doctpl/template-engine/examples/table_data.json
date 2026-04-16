@@ -1,0 +1,61 @@
+{
+  "report_title": "Q1 2024 Sales Report",
+  "generated_date": "2024-03-31",
+  "department": "North America",
+
+  "sales_reps": [
+    {
+      "name": "Alice Johnson",
+      "region": "Northeast",
+      "deals_closed": 12,
+      "revenue": 145000,
+      "quota": 120000
+    },
+    {
+      "name": "Bob Smith",
+      "region": "Southeast",
+      "deals_closed": 8,
+      "revenue": 98000,
+      "quota": 100000
+    },
+    {
+      "name": "Carol Williams",
+      "region": "Midwest",
+      "deals_closed": 15,
+      "revenue": 187000,
+      "quota": 150000
+    },
+    {
+      "name": "David Brown",
+      "region": "Southwest",
+      "deals_closed": 10,
+      "revenue": 112000,
+      "quota": 110000
+    },
+    {
+      "name": "Eva Martinez",
+      "region": "West Coast",
+      "deals_closed": 18,
+      "revenue": 234000,
+      "quota": 200000
+    }
+  ],
+
+  "products": [
+    { "sku": "PRD-001", "name": "Enterprise Suite", "units_sold": 45, "unit_price": 2500 },
+    { "sku": "PRD-002", "name": "Professional Plan", "units_sold": 120, "unit_price": 500 },
+    { "sku": "PRD-003", "name": "Starter Pack", "units_sold": 340, "unit_price": 99 },
+    { "sku": "PRD-004", "name": "Add-on Module A", "units_sold": 89, "unit_price": 150 },
+    { "sku": "PRD-005", "name": "Add-on Module B", "units_sold": 67, "unit_price": 200 }
+  ],
+
+  "monthly_summary": [
+    { "month": "January", "revenue": 185000, "expenses": 45000, "new_customers": 23 },
+    { "month": "February", "revenue": 210000, "expenses": 52000, "new_customers": 31 },
+    { "month": "March", "revenue": 381000, "expenses": 67000, "new_customers": 45 }
+  ],
+
+  "total_revenue": 776000,
+  "total_expenses": 164000,
+  "total_profit": 612000
+}

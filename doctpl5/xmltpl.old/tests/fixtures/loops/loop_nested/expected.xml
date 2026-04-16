@@ -1,0 +1,15 @@
+<root>
+  <category>
+    <name>Fruits</name>
+    <products>
+      <product>Apple</product>
+      <product>Banana</product>
+    </products>
+  </category>
+  <category>
+    <name>Vegetables</name>
+    <products>
+      <product>Carrot</product>
+    </products>
+  </category>
+</root>

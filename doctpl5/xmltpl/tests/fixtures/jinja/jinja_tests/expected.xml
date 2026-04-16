@@ -1,0 +1,5 @@
+<root>
+  <defined>value is defined</defined>
+  <not_defined>missing is not defined</not_defined>
+  <iterable>items is iterable</iterable>
+</root>

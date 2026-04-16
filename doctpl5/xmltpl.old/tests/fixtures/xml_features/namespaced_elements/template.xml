@@ -1,0 +1,5 @@
+<root xmlns:app="http://example.com/app">
+  <app:user id="{{ id }}">
+    <app:name>{{ name }}</app:name>
+  </app:user>
+</root>

@@ -1,0 +1,11 @@
+<root>
+  <_>{% if outer %}</_>
+  <outer>
+    <_>{% if inner %}</_>
+    <inner>both true</inner>
+    <_>{% else %}</_>
+    <inner>outer only</inner>
+    <_>{% endif %}</_>
+  </outer>
+  <_>{% endif %}</_>
+</root>

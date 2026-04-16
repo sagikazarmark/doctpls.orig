@@ -1,0 +1,49 @@
+[package]
+name = "template-engine"
+version = "0.1.0"
+edition = "2021"
+description = "A document template engine supporting HTML, XML, and DOCX formats with Jinja-style syntax"
+license = "MIT"
+authors = ["Template Engine Contributors"]
+
+[[bin]]
+name = "template-engine"
+path = "src/main.rs"
+
+[lib]
+name = "template_engine"
+path = "src/lib.rs"
+
+[dependencies]
+# CLI
+clap = { version = "4", features = ["derive"] }
+
+# JSON
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# XML parsing
+quick-xml = "0.37"
+
+# ZIP handling (pure Rust, no native dependencies)
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+# Date/time
+chrono = { version = "0.4", features = ["serde"] }
+
+# Ordered maps (preserve JSON key order)
+indexmap = { version = "2", features = ["serde"] }
+
+# Unicode handling
+unicode-segmentation = "1"
+
+# Error handling
+thiserror = "2"
+
+[dev-dependencies]
+tempfile = "3"
+pretty_assertions = "1"
+
+[profile.release]
+lto = true
+codegen-units = 1

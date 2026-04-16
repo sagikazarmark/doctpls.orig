@@ -1,0 +1,32 @@
+{
+  "client": {
+    "name": "Flexibill Informatikai és Pénzügyi Szolgáltató Kft",
+    "address": "1066 Budapest, Mozsár utca 16."
+  },
+  "company": {
+    "name": "Sági-Kazár Márk EV.",
+    "address": "2230 Gyömrő, Darányi utca 68."
+  },
+  "subject": "Infrastruktúra üzemeltetés és fejlesztés",
+  "items": [
+    {
+      "title": "Havi alapdíj",
+      "amount": 60000
+    },
+    {
+      "title": "Rendelkezésre állási díj",
+      "amount": 90000
+    }
+  ],
+  "hourlyRate": 25000,
+  "timesheet": [
+    {
+      "activity": "Flexibill adatbázis migráció előkészítés",
+      "hours": 2
+    },
+    {
+      "activity": "Flexibill adatbázis migráció",
+      "hours": 7
+    }
+  ]
+}

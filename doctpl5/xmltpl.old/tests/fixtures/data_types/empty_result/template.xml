@@ -1,0 +1,8 @@
+<root>
+  <_>{% if show_a %}</_>
+  <a>content a</a>
+  <_>{% endif %}</_>
+  <_>{% if show_b %}</_>
+  <b>content b</b>
+  <_>{% endif %}</_>
+</root>

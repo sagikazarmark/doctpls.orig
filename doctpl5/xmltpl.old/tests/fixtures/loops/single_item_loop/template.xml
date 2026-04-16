@@ -1,0 +1,5 @@
+<root>
+  <_>{% for item in items %}</_>
+  <item first="{{ loop.first }}" last="{{ loop.last }}" only="{{ loop.first and loop.last }}">{{ item }}</item>
+  <_>{% endfor %}</_>
+</root>

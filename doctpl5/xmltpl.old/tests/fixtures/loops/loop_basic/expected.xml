@@ -1,0 +1,12 @@
+<root>
+  <items>
+    <item>
+      <name>Apple</name>
+      <price>1.5</price>
+    </item>
+    <item>
+      <name>Banana</name>
+      <price>0.75</price>
+    </item>
+  </items>
+</root>

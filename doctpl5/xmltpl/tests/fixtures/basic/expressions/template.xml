@@ -1,0 +1,6 @@
+<root>
+  <sum>{{ a + b }}</sum>
+  <product>{{ a * b }}</product>
+  <ternary>{{ "yes" if flag else "no" }}</ternary>
+  <comparison>{{ a > b }}</comparison>
+</root>

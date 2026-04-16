@@ -1,0 +1,5 @@
+<root>
+  <chained>{{ text | lower | trim | upper }}</chained>
+  <reversed>{{ items | reverse | join("-") }}</reversed>
+  <first_upper>{{ name | first | upper }}</first_upper>
+</root>

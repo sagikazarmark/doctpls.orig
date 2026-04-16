@@ -1,0 +1,19 @@
+<root>
+  <a>
+    <b>
+      <c>
+        <d>
+          <e>{% if show %}</e>
+        </d>
+      </c>
+    </b>
+    <content>{{ message }}</content>
+    <b>
+      <c>
+        <d>
+          <e>{% endif %}</e>
+        </d>
+      </c>
+    </b>
+  </a>
+</root>

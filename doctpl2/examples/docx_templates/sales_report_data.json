@@ -1,0 +1,108 @@
+{
+  "company_name": "TechCorp Industries",
+  "report_title": "Quarterly Sales Report",
+  "period_start": "October 1, 2024",
+  "period_end": "December 31, 2024",
+  "generated_date": "January 5, 2025",
+  "total_revenue": 1523450.75,
+  "departments": [
+    {
+      "name": "Enterprise Sales",
+      "head": "Jennifer Martinez",
+      "revenue": 845200.50,
+      "employees": [
+        {
+          "name": "Robert Chen",
+          "role": "Senior Account Executive",
+          "sales": 245000.00,
+          "target": 200000.00,
+          "percentage": 122
+        },
+        {
+          "name": "Sarah Williams",
+          "role": "Account Executive",
+          "sales": 189500.00,
+          "target": 175000.00,
+          "percentage": 108
+        },
+        {
+          "name": "Michael Brown",
+          "role": "Account Executive",
+          "sales": 156700.50,
+          "target": 175000.00,
+          "percentage": 90
+        },
+        {
+          "name": "Emily Davis",
+          "role": "Junior Account Executive",
+          "sales": 134000.00,
+          "target": 125000.00,
+          "percentage": 107
+        },
+        {
+          "name": "David Wilson",
+          "role": "Junior Account Executive",
+          "sales": 120000.00,
+          "target": 125000.00,
+          "percentage": 96
+        }
+      ]
+    },
+    {
+      "name": "SMB Sales",
+      "head": "Thomas Anderson",
+      "revenue": 412750.25,
+      "employees": [
+        {
+          "name": "Lisa Thompson",
+          "role": "Team Lead",
+          "sales": 145250.25,
+          "target": 140000.00,
+          "percentage": 104
+        },
+        {
+          "name": "Kevin Johnson",
+          "role": "Sales Representative",
+          "sales": 98500.00,
+          "target": 100000.00,
+          "percentage": 99
+        },
+        {
+          "name": "Amanda Garcia",
+          "role": "Sales Representative",
+          "sales": 112000.00,
+          "target": 100000.00,
+          "percentage": 112
+        },
+        {
+          "name": "Brian Lee",
+          "role": "Sales Representative",
+          "sales": 57000.00,
+          "target": 75000.00,
+          "percentage": 76
+        }
+      ]
+    },
+    {
+      "name": "Retail Partnerships",
+      "head": "Rachel Kim",
+      "revenue": 265500.00,
+      "employees": [
+        {
+          "name": "Christopher Moore",
+          "role": "Partnership Manager",
+          "sales": 165500.00,
+          "target": 150000.00,
+          "percentage": 110
+        },
+        {
+          "name": "Jessica Taylor",
+          "role": "Account Manager",
+          "sales": 100000.00,
+          "target": 100000.00,
+          "percentage": 100
+        }
+      ]
+    }
+  ]
+}

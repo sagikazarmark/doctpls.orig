@@ -1,0 +1,39 @@
+{
+  "invoice": {
+    "number": "INV-2024-001",
+    "date": "2024-01-15"
+  },
+  "customer": {
+    "name": "Acme Corporation",
+    "address": "123 Main Street, Suite 500",
+    "city": "San Francisco",
+    "state": "CA",
+    "zip": "94102"
+  },
+  "items": [
+    {
+      "description": "Widget Pro",
+      "quantity": 10,
+      "unit_price": 29.99,
+      "total": 299.90
+    },
+    {
+      "description": "Gadget Deluxe",
+      "quantity": 5,
+      "unit_price": 49.99,
+      "total": 249.95
+    },
+    {
+      "description": "Service Package",
+      "quantity": 1,
+      "unit_price": 199.00,
+      "total": 199.00
+    }
+  ],
+  "subtotal": 748.85,
+  "tax_rate": 0.0875,
+  "tax": 65.52,
+  "total": 814.37,
+  "notes": "Payment due within 30 days.\nThank you for your business!",
+  "premium_member": true
+}

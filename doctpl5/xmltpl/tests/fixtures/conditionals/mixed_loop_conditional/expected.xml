@@ -1,0 +1,9 @@
+<root>
+  <user>
+    <name>Alice</name>
+    <status>Active</status>
+  </user>
+  <user>
+    <name>Bob</name>
+  </user>
+</root>

@@ -1,0 +1,4 @@
+<root>
+  <concat>{{ first ~ " " ~ last }}</concat>
+  <with_literal>{{ "Hello, " ~ name ~ "!" }}</with_literal>
+</root>

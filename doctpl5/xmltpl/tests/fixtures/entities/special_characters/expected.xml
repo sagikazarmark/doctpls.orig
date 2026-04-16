@@ -1,0 +1,4 @@
+<root>
+  <text>&lt;script&gt;alert('xss')&lt;/script&gt;</text>
+  <attr value="quote&quot;here"/>
+</root>

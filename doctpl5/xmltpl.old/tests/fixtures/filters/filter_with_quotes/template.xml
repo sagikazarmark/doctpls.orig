@@ -1,0 +1,5 @@
+<root>
+  <with_default>{{ missing | default("fallback value") }}</with_default>
+  <replaced>{{ text | replace("old", "new") }}</replaced>
+  <joined>{{ items | join(", ") }}</joined>
+</root>

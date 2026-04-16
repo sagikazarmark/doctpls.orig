@@ -1,0 +1,46 @@
+{
+  "invoice_number": "INV-2024-001",
+  "date": "January 15, 2024",
+  "customer": {
+    "name": "Acme Corporation",
+    "address": "123 Business Lane",
+    "city": "San Francisco",
+    "state": "CA",
+    "zip": "94102"
+  },
+  "items": [
+    {
+      "name": "Widget Pro",
+      "description": "Professional-grade widget with extended warranty",
+      "quantity": 10,
+      "price": 99.99,
+      "total": 999.90
+    },
+    {
+      "name": "Gadget Basic",
+      "description": "Entry-level gadget for everyday use",
+      "quantity": 25,
+      "price": 24.99,
+      "total": 624.75
+    },
+    {
+      "name": "Service Package",
+      "description": "Annual maintenance and support plan",
+      "quantity": 1,
+      "price": 499.00,
+      "total": 499.00
+    },
+    {
+      "name": "Accessory Kit",
+      "description": "Complete set of accessories and cables",
+      "quantity": 5,
+      "price": 34.99,
+      "total": 174.95
+    }
+  ],
+  "subtotal": 2298.60,
+  "tax_rate": 8.5,
+  "tax_amount": 195.38,
+  "total": 2493.98,
+  "notes": "Payment due within 30 days. Thank you for your business!"
+}

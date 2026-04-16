@@ -1,0 +1,7 @@
+{
+  "user": {
+    "name": "Alice",
+    "contact": { "email": "alice@example.com" },
+    "address": { "city": "Portland" }
+  }
+}

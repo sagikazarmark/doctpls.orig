@@ -1,0 +1,13 @@
+<root>
+  <_>
+    <r><t>{%</t></r>
+    <r><t> for x in </t></r>
+    <r><t>items %}</t></r>
+  </_>
+  <item>{{ x }}</item>
+  <_>
+    <r><t>{%</t></r>
+    <r><t> endfor</t></r>
+    <r><t> %}</t></r>
+  </_>
+</root>

@@ -1,0 +1,5 @@
+<root>
+  <first>{{ items[0] }}</first>
+  <second>{{ items[1].name }}</second>
+  <last>{{ items[-1] }}</last>
+</root>

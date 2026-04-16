@@ -1,0 +1,5 @@
+<root>
+  <!-- This is a comment -->
+  <item>content</item>
+  <!-- Another comment with special chars: < > & -->
+</root>

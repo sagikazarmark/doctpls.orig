@@ -1,0 +1,8 @@
+<root>
+  <bool_true>{{ bool_true }}</bool_true>
+  <bool_false>{{ bool_false }}</bool_false>
+  <integer>{{ integer }}</integer>
+  <negative>{{ negative }}</negative>
+  <float>{{ float_val }}</float>
+  <zero>{{ zero }}</zero>
+</root>

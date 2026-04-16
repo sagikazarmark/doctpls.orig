@@ -1,0 +1,36 @@
+[package]
+name = "doctpl"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+description = "A document template engine for rendering DOCX, XML, and HTML templates with JSON data"
+license = "MIT"
+keywords = ["template", "docx", "jinja", "document", "rendering"]
+categories = ["template-engine", "text-processing"]
+readme = "README.md"
+
+[[bin]]
+name = "doctpl"
+path = "src/main.rs"
+
+[lib]
+name = "doctpl"
+path = "src/lib.rs"
+
+[dependencies]
+xmljinja = { path = "../../xmltpl" }
+minijinja = { version = "2.14", features = ["json", "builtins"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+thiserror = "2"
+clap = { version = "4", features = ["derive"] }
+
+[dev-dependencies]
+tempfile = "3"
+pretty_assertions = "1"
+criterion = { version = "0.5", features = ["html_reports"] }
+
+[[bench]]
+name = "docx_render"
+harness = false

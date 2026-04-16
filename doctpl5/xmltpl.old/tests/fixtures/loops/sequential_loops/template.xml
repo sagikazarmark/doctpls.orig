@@ -1,0 +1,12 @@
+<root>
+  <first_group>
+    <_>{% for item in group1 %}</_>
+    <item>{{ item }}</item>
+    <_>{% endfor %}</_>
+  </first_group>
+  <second_group>
+    <_>{% for item in group2 %}</_>
+    <item>{{ item }}</item>
+    <_>{% endfor %}</_>
+  </second_group>
+</root>

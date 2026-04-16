@@ -1,0 +1,5 @@
+<root>
+  <empty>{{ empty_value }}</empty>
+  <with_default>{{ empty_value | default("fallback", true) }}</with_default>
+  <surrounded>before{{ empty_value }}after</surrounded>
+</root>

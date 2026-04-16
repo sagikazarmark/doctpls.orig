@@ -1,0 +1,109 @@
+{
+  "meeting_title": "Q1 2025 Product Planning Meeting",
+  "meeting_date": "January 10, 2025",
+  "start_time": "10:00 AM",
+  "end_time": "12:00 PM",
+  "location": "Conference Room A / Zoom",
+  "facilitator": "Jennifer Martinez",
+  "attendees": [
+    {
+      "name": "Jennifer Martinez",
+      "role": "Product Director",
+      "present": true
+    },
+    {
+      "name": "Robert Chen",
+      "role": "Engineering Lead",
+      "present": true
+    },
+    {
+      "name": "Sarah Williams",
+      "role": "UX Designer",
+      "present": true
+    },
+    {
+      "name": "Michael Brown",
+      "role": "QA Manager",
+      "present": true
+    },
+    {
+      "name": "Emily Davis",
+      "role": "Marketing Manager",
+      "present": false
+    },
+    {
+      "name": "David Wilson",
+      "role": "Sales Director",
+      "present": true
+    }
+  ],
+  "agenda_items": [
+    {
+      "title": "Q4 2024 Review",
+      "presenter": "Jennifer Martinez",
+      "discussion": "Reviewed Q4 performance metrics. Product launch exceeded expectations with 15% higher adoption than projected. Customer satisfaction scores improved by 8 points.",
+      "decision": "Approved continuation of current product strategy with minor adjustments."
+    },
+    {
+      "title": "Q1 2025 Roadmap",
+      "presenter": "Robert Chen",
+      "discussion": "Engineering presented the technical roadmap for Q1. Focus areas include performance improvements, mobile app redesign, and API v2 development. Team capacity was discussed.",
+      "decision": "Approved roadmap with priority given to mobile app redesign."
+    },
+    {
+      "title": "New Feature Proposals",
+      "presenter": "Sarah Williams",
+      "discussion": "Three new feature proposals were presented based on user research: automated reporting, dashboard customization, and team collaboration tools. Each proposal was evaluated for effort vs. impact.",
+      "decision": null
+    },
+    {
+      "title": "Resource Allocation",
+      "presenter": "Jennifer Martinez",
+      "discussion": "Discussed hiring needs for Q1. Engineering requested two additional developers. Design team requested one additional UX researcher. Budget constraints were reviewed.",
+      "decision": "Approved one engineering hire; design hire deferred to Q2 pending budget review."
+    }
+  ],
+  "action_items": [
+    {
+      "description": "Finalize mobile app wireframes",
+      "owner": "Sarah Williams",
+      "due_date": "January 20, 2025",
+      "priority": "high"
+    },
+    {
+      "description": "Create technical specification for API v2",
+      "owner": "Robert Chen",
+      "due_date": "January 25, 2025",
+      "priority": "high"
+    },
+    {
+      "description": "Post engineering job listing",
+      "owner": "Jennifer Martinez",
+      "due_date": "January 15, 2025",
+      "priority": "medium"
+    },
+    {
+      "description": "Schedule user interviews for feature validation",
+      "owner": "Sarah Williams",
+      "due_date": "January 31, 2025",
+      "priority": "medium"
+    },
+    {
+      "description": "Prepare Q1 marketing campaign brief",
+      "owner": "Emily Davis",
+      "due_date": "January 22, 2025",
+      "priority": "low"
+    },
+    {
+      "description": "Review and approve QA test plan",
+      "owner": "Michael Brown",
+      "due_date": "January 18, 2025",
+      "priority": "high"
+    }
+  ],
+  "next_meeting": {
+    "date": "January 24, 2025",
+    "time": "10:00 AM",
+    "location": "Conference Room B"
+  }
+}

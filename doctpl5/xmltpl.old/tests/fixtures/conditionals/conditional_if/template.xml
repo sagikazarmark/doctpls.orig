@@ -1,0 +1,6 @@
+<root>
+  <user>{{ user.name }}</user>
+  <_>{% if user.is_admin %}</_>
+  <admin-panel>Welcome, admin!</admin-panel>
+  <_>{% endif %}</_>
+</root>

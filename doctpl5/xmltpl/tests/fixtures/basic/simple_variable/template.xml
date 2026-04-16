@@ -1,0 +1,4 @@
+<root>
+  <greeting>Hello, {{ name }}!</greeting>
+  <count>{{ count }}</count>
+</root>

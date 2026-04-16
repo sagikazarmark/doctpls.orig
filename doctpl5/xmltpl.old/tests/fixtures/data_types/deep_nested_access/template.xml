@@ -1,0 +1,6 @@
+<root>
+  <level1>{{ data.level1 }}</level1>
+  <level2>{{ data.nested.level2 }}</level2>
+  <level3>{{ data.nested.deep.level3 }}</level3>
+  <level4>{{ data.nested.deep.deeper.level4 }}</level4>
+</root>

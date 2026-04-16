@@ -1,0 +1,10 @@
+<root>
+  <_>{% for user in users %}</_>
+  <user>
+    <name>{{ user.name }}</name>
+    <_>{% if user.active %}</_>
+    <status>Active</status>
+    <_>{% endif %}</_>
+  </user>
+  <_>{% endfor %}</_>
+</root>

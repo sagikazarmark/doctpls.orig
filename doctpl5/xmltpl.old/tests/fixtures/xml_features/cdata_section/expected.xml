@@ -1,0 +1,8 @@
+<root>
+  <script><![CDATA[
+    if (x < 10 && y > 5) {
+      console.log("hello");
+    }
+  ]]></script>
+  <data>normal</data>
+</root>

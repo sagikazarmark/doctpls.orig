@@ -1,0 +1,38 @@
+[package]
+name = "template-engine"
+version = "0.1.0"
+edition = "2021"
+description = "A Rust library and CLI tool for rendering document templates with JSON data"
+license = "MIT"
+
+[lib]
+name = "template_engine"
+path = "src/lib.rs"
+
+[[bin]]
+name = "template-engine"
+path = "src/cli.rs"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+indexmap = { version = "2.0", features = ["serde"] }
+chrono = { version = "0.4", default-features = false, features = ["std", "clock"] }
+zip = { version = "2.1", default-features = false, features = ["deflate"] }
+thiserror = "2.0"
+clap = { version = "4.0", features = ["derive"] }
+
+[[example]]
+name = "create_docx_template"
+path = "examples/create_docx_template.rs"
+
+[[example]]
+name = "create_table_docx"
+path = "examples/create_table_docx.rs"
+
+[[example]]
+name = "create_word_template"
+path = "examples/create_word_template.rs"
+
+[dev-dependencies]
+tempfile = "3.0"

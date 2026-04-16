@@ -1,0 +1,7 @@
+<root>
+  <_>  {% for x in items %}  </_>
+  <item>{{ x }}</item>
+  <_>
+    {% endfor %}
+  </_>
+</root>

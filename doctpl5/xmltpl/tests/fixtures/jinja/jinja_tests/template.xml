@@ -1,0 +1,11 @@
+<root>
+  <_>{% if value is defined %}</_>
+  <defined>value is defined</defined>
+  <_>{% endif %}</_>
+  <_>{% if missing is not defined %}</_>
+  <not_defined>missing is not defined</not_defined>
+  <_>{% endif %}</_>
+  <_>{% if items is iterable %}</_>
+  <iterable>items is iterable</iterable>
+  <_>{% endif %}</_>
+</root>

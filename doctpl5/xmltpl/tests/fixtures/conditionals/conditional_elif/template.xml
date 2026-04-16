@@ -1,0 +1,9 @@
+<root>
+  <_>{% if level == "gold" %}</_>
+  <badge>Gold Member</badge>
+  <_>{% elif level == "silver" %}</_>
+  <badge>Silver Member</badge>
+  <_>{% else %}</_>
+  <badge>Bronze Member</badge>
+  <_>{% endif %}</_>
+</root>

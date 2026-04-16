@@ -1,0 +1,4 @@
+<root>
+  <concat>John Doe</concat>
+  <with_literal>Hello, World!</with_literal>
+</root>

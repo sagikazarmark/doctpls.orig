@@ -1,0 +1,4 @@
+<root>
+  <combined>{{ first }}{{ second }}{{ third }}</combined>
+  <spaced>{{ a }} and {{ b }}</spaced>
+</root>

@@ -1,0 +1,9 @@
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+  <w:p>
+    <w:r><w:t>Dear </w:t></w:r>
+    <w:r><w:t>John Doe</w:t></w:r>
+    <w:r><w:t/></w:r>
+    <w:r><w:t/></w:r>
+    <w:r><w:t>,</w:t></w:r>
+  </w:p>
+</w:document>

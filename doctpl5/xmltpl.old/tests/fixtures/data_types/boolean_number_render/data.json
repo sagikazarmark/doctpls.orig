@@ -1,0 +1,8 @@
+{
+  "bool_true": true,
+  "bool_false": false,
+  "integer": 42,
+  "negative": -17,
+  "float_val": 3.14159,
+  "zero": 0
+}

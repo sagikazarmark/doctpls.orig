@@ -1,0 +1,5 @@
+<root>
+  <_>{% for item in items %}</_>
+  <item idx="{{ loop.index0 }}" rev="{{ loop.revindex }}" len="{{ loop.length }}">{{ item }}</item>
+  <_>{% endfor %}</_>
+</root>

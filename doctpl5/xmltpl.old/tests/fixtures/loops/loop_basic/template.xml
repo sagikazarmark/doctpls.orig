@@ -1,0 +1,10 @@
+<root>
+  <items>
+    <_>{% for item in items %}</_>
+    <item>
+      <name>{{ item.name }}</name>
+      <price>{{ item.price }}</price>
+    </item>
+    <_>{% endfor %}</_>
+  </items>
+</root>

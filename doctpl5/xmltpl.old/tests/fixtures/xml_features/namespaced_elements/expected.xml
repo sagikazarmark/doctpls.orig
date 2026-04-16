@@ -1,0 +1,5 @@
+<root xmlns:app="http://example.com/app">
+  <app:user id="123">
+    <app:name>Alice</app:name>
+  </app:user>
+</root>

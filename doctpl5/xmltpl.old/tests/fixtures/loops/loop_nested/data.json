@@ -1,0 +1,12 @@
+{
+  "categories": [
+    {
+      "name": "Fruits",
+      "products": ["Apple", "Banana"]
+    },
+    {
+      "name": "Vegetables",
+      "products": ["Carrot"]
+    }
+  ]
+}

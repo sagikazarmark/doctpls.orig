@@ -1,0 +1,5 @@
+<root>
+  <greeting>{{ greeting }}</greeting>
+  <emoji>{{ emoji }}</emoji>
+  <chinese>{{ chinese }}</chinese>
+</root>

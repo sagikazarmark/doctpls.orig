@@ -1,0 +1,4 @@
+<root>
+  <text>{{ content }}</text>
+  <attr value="{{ attr_value }}"/>
+</root>

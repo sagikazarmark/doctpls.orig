@@ -1,0 +1,20 @@
+{
+  "recipient_name": "Sarah Johnson",
+  "company_name": "Acme Technologies",
+  "start_date": "January 15, 2024",
+  "manager_name": "Michael Chen",
+  "sender_name": "Emily Rodriguez",
+  "sender_title": "HR Director",
+  "team_members": [
+    { "name": "Alex Kim", "role": "Senior Developer" },
+    { "name": "Jordan Lee", "role": "Product Manager" },
+    { "name": "Casey Smith", "role": "UX Designer" }
+  ],
+  "tasks": [
+    "Complete onboarding paperwork",
+    "Set up your workstation",
+    "Meet with your manager",
+    "Review team documentation",
+    "Attend welcome lunch"
+  ]
+}

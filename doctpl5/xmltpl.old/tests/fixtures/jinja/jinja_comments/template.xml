@@ -1,0 +1,5 @@
+<root>
+  {# This is a Jinja comment that should not appear in output #}
+  <item>{{ value }}</item>
+  {# Another comment #}
+</root>

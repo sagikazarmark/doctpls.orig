@@ -1,0 +1,25 @@
+[package]
+name = "xml-template"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+description = "A Rust library for rendering XML templates with JSON data using MiniJinja"
+license = "MIT"
+keywords = ["xml", "template", "jinja", "minijinja", "rendering"]
+categories = ["template-engine", "text-processing", "parsing"]
+readme = "README.md"
+
+[lib]
+name = "xml_template"
+path = "src/lib.rs"
+
+[dependencies]
+minijinja = { version = "2.14", features = ["json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+quick-xml = "0.39"
+thiserror = "2"
+regex = "1"
+
+[dev-dependencies]
+pretty_assertions = "1"

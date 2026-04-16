@@ -1,0 +1,5 @@
+<root>
+  <with_default>fallback value</with_default>
+  <replaced>the new value is new</replaced>
+  <joined>apple, banana, cherry</joined>
+</root>

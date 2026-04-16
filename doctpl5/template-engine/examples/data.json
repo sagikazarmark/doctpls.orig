@@ -1,0 +1,41 @@
+{
+  "company": {
+    "name": "Acme Corporation",
+    "address": "123 Main Street",
+    "city": "Springfield",
+    "country": "USA"
+  },
+  "invoice": {
+    "number": "INV-2024-001",
+    "date": "2024-03-15",
+    "due_date": "2024-04-15"
+  },
+  "customer": {
+    "name": "John Smith",
+    "email": "john.smith@example.com",
+    "address": "456 Oak Avenue"
+  },
+  "items": [
+    {
+      "description": "Widget Pro",
+      "quantity": 5,
+      "unit_price": 29.99
+    },
+    {
+      "description": "Gadget Plus",
+      "quantity": 3,
+      "unit_price": 49.99
+    },
+    {
+      "description": "Service Package",
+      "quantity": 1,
+      "unit_price": 199.99
+    }
+  ],
+  "subtotal": 449.89,
+  "tax_rate": 0.08,
+  "tax": 35.99,
+  "total": 485.88,
+  "notes": "Thank you for your business!",
+  "paid": false
+}

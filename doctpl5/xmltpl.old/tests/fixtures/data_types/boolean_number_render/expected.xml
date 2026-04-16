@@ -1,0 +1,8 @@
+<root>
+  <bool_true>true</bool_true>
+  <bool_false>false</bool_false>
+  <integer>42</integer>
+  <negative>-17</negative>
+  <float>3.14159</float>
+  <zero>0</zero>
+</root>

@@ -1,0 +1,5 @@
+<root>
+  <_>{% for i in range(5) %}</_>
+  <num>{{ i }}</num>
+  <_>{% endfor %}</_>
+</root>

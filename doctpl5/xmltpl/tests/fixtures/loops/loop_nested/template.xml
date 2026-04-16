@@ -1,0 +1,12 @@
+<root>
+  <_>{% for category in categories %}</_>
+  <category>
+    <name>{{ category.name }}</name>
+    <products>
+      <_>{% for product in category.products %}</_>
+      <product>{{ product }}</product>
+      <_>{% endfor %}</_>
+    </products>
+  </category>
+  <_>{% endfor %}</_>
+</root>

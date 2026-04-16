@@ -1,0 +1,11 @@
+<root>
+  <item index="1" first="true" last="false">
+    a
+  </item>
+  <item index="2" first="false" last="false">
+    b
+  </item>
+  <item index="3" first="false" last="true">
+    c
+  </item>
+</root>

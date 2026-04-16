@@ -1,0 +1,7 @@
+<root>
+  <_>{%     if   show     %}</_>
+  <item>visible</item>
+  <_>{%
+    endif
+  %}</_>
+</root>

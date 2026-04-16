@@ -1,0 +1,7 @@
+<root>
+  <_>{% if premium %}</_>
+  <status>Premium Member</status>
+  <_>{% else %}</_>
+  <status>Free Tier</status>
+  <_>{% endif %}</_>
+</root>

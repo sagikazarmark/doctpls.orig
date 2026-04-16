@@ -1,0 +1,13 @@
+<root>
+  <row>
+    <cell>{% for x in items %}</cell>
+    <cell>Header</cell>
+  </row>
+  <row>
+    <cell>{{ x }}</cell>
+  </row>
+  <row>
+    <cell>{% endfor %}</cell>
+    <cell>Footer</cell>
+  </row>
+</root>

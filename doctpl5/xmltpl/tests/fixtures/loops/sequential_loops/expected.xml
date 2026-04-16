@@ -1,0 +1,11 @@
+<root>
+  <first_group>
+    <item>a</item>
+    <item>b</item>
+  </first_group>
+  <second_group>
+    <item>x</item>
+    <item>y</item>
+    <item>z</item>
+  </second_group>
+</root>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ report_title }}</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; color: #333; }
+        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        h2 { color: #34495e; margin-top: 30px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #3498db; color: white; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        tr:hover { background-color: #f1f1f1; }
+        .number { text-align: right; }
+        .success { color: #27ae60; font-weight: bold; }
+        .warning { color: #e74c3c; font-weight: bold; }
+        .summary-row { background-color: #ecf0f1 !important; font-weight: bold; }
+        .meta { color: #7f8c8d; font-size: 14px; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <h1>{{ report_title }}</h1>
+    <div class="meta">
+        Department: {{ department }} | Generated: {{ generated_date | date('%B %d, %Y') }}
+    </div>
+
+    {# ===== TABLE 1: Sales Representatives with Conditional Formatting ===== #}
+    <h2>Sales Representative Performance</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Name</th>
+                <th>Region</th>
+                <th>Deals Closed</th>
+                <th>Revenue</th>
+                <th>Quota</th>
+                <th>% of Quota</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for rep in sales_reps %}
+            <tr>
+                <td>{{ loop.index }}</td>
+                <td>{{ rep.name }}</td>
+                <td>{{ rep.region }}</td>
+                <td class="number">{{ rep.deals_closed }}</td>
+                <td class="number">${{ rep.revenue | format_number }}</td>
+                <td class="number">${{ rep.quota | format_number }}</td>
+                <td class="number">{{ ((rep.revenue / rep.quota) * 100) | round }}%</td>
+                <td>
+                    {% if rep.revenue >= rep.quota %}
+                    <span class="success">Met Quota</span>
+                    {% else %}
+                    <span class="warning">Below Quota</span>
+                    {% endif %}
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    {# ===== TABLE 2: Product Sales with Row Calculations ===== #}
+    <h2>Product Sales Summary</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>SKU</th>
+                <th>Product Name</th>
+                <th>Units Sold</th>
+                <th>Unit Price</th>
+                <th>Total Revenue</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for product in products %}
+            <tr>
+                <td>{{ product.sku }}</td>
+                <td>{{ product.name }}</td>
+                <td class="number">{{ product.units_sold }}</td>
+                <td class="number">${{ product.unit_price | format_number(2) }}</td>
+                <td class="number">${{ (product.units_sold * product.unit_price) | format_number(2) }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    {# ===== TABLE 3: Monthly Summary with First/Last Row Styling ===== #}
+    <h2>Monthly Performance</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Month</th>
+                <th>Revenue</th>
+                <th>Expenses</th>
+                <th>Profit</th>
+                <th>New Customers</th>
+                <th>Notes</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for month in monthly_summary %}
+            <tr>
+                <td>
+                    {{ month.month }}
+                    {% if loop.first %} (Start of Quarter){% endif %}
+                    {% if loop.last %} (End of Quarter){% endif %}
+                </td>
+                <td class="number">${{ month.revenue | format_number }}</td>
+                <td class="number">${{ month.expenses | format_number }}</td>
+                <td class="number">${{ (month.revenue - month.expenses) | format_number }}</td>
+                <td class="number">{{ month.new_customers }}</td>
+                <td>
+                    {% if loop.index == 1 %}
+                    Baseline month
+                    {% elif month.revenue > 200000 %}
+                    <span class="success">Strong performance</span>
+                    {% else %}
+                    Normal
+                    {% endif %}
+                </td>
+            </tr>
+            {% endfor %}
+            <tr class="summary-row">
+                <td>TOTAL</td>
+                <td class="number">${{ total_revenue | format_number }}</td>
+                <td class="number">${{ total_expenses | format_number }}</td>
+                <td class="number">${{ total_profit | format_number }}</td>
+                <td class="number">99</td>
+                <td>Q1 Summary</td>
+            </tr>
+        </tbody>
+    </table>
+
+    {# ===== TABLE 4: Using loop.index0 for Zebra Striping (manual) ===== #}
+    <h2>Sales Reps (Ranked by Revenue)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Rank</th>
+                <th>Sales Rep</th>
+                <th>Revenue</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for rep in sales_reps %}
+            <tr>
+                <td>
+                    {% if loop.index == 1 %}
+                    #1
+                    {% elif loop.index == 2 %}
+                    #2
+                    {% elif loop.index == 3 %}
+                    #3
+                    {% else %}
+                    {{ loop.index }}
+                    {% endif %}
+                </td>
+                <td>{{ rep.name }} ({{ rep.region }})</td>
+                <td class="number">${{ rep.revenue | format_number }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+</body>
+</html>

@@ -1,0 +1,7 @@
+<root>
+  <user>
+    <name>{{ user.name }}</name>
+    <email>{{ user.contact.email }}</email>
+    <city>{{ user.address.city }}</city>
+  </user>
+</root>

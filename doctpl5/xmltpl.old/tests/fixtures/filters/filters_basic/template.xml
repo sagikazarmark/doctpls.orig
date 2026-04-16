@@ -1,0 +1,6 @@
+<root>
+  <upper>{{ name | upper }}</upper>
+  <lower>{{ name | lower }}</lower>
+  <rounded>{{ price | round(2) }}</rounded>
+  <default>{{ missing | default("N/A") }}</default>
+</root>
